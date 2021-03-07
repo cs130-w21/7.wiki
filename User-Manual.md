@@ -15,11 +15,13 @@ YummY application is up and running : [https://yummy-web.herokuapp.com/](https:/
 
 ![https://github.com/cs130-w21/7/blob/screenshots/images/MainPage1.png](https://github.com/cs130-w21/7/blob/screenshots/images/MainPage1.png)  
 
-2. Click on **LOG IN** button  
+2. Click on **LOG IN** button.  
+This will lead you to log in page.
 
 ![https://github.com/cs130-w21/7/blob/screenshots/images/LogInPage1.png](https://github.com/cs130-w21/7/blob/screenshots/images/LogInPage1.png)  
 
 2-1. If you don't have an account, click on **SIGN UP** button  
+This will lead you to sign up page. Fill in the information and click **SIGN UP** button.  
 
 ![https://github.com/cs130-w21/7/blob/screenshots/images/SignUpPage.png](https://github.com/cs130-w21/7/blob/screenshots/images/SignUpPage.png)  
 
@@ -27,7 +29,7 @@ YummY application is up and running : [https://yummy-web.herokuapp.com/](https:/
 
 ![https://github.com/cs130-w21/7/blob/screenshots/images/LogInPage2.png](https://github.com/cs130-w21/7/blob/screenshots/images/LogInPage2.png)
 
-You are now logged in!  
+3. You are now logged in!  
 
 ![https://github.com/cs130-w21/7/blob/screenshots/images/MainPage2.png](https://github.com/cs130-w21/7/blob/screenshots/images/MainPage2.png)
 
