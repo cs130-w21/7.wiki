@@ -52,29 +52,31 @@ You currently have no events in **Your Events**
 ![https://github.com/cs130-w21/7/blob/screenshots/images/EventPage1.png](https://github.com/cs130-w21/7/blob/screenshots/images/EventPage1.png)
 
 2. You can create an event by clicking the **CREATE AN EVENT** button.  
-This will lead you to event creating page. Fill in the information of the event and click **CREATE EVENT** button.  
+This will lead you to event creating page. Fill in the information of your event and click **CREATE EVENT** button.  
 
 ![https://github.com/cs130-w21/7/blob/screenshots/images/CreateEventPage.png](https://github.com/cs130-w21/7/blob/screenshots/images/CreateEventPage.png)
 
-You will see the event that you have created on **Your Events**:
+You will see that the event that you have created is now listed on **Your Events**:
 
 ![https://github.com/cs130-w21/7/blob/screenshots/images/EventPage2.png](https://github.com/cs130-w21/7/blob/screenshots/images/EventPage2.png)
 
 3. If you click on the event card, it will forward you to the page with selected event details.  
-3-1. If you select the event from **All other events**, you will see the detail information of the event and **JOIN THIS EVENT** button.  
-You can click on **JOIN THIS EVENT** button to join the event.  
+
+3-1. If you select the event from **All other events**, you will be forwarded to the event details page with **JOIN THIS EVENT** button.  
 
 ![https://github.com/cs130-w21/7/blob/screenshots/images/EventDetailPage2.png](https://github.com/cs130-w21/7/blob/screenshots/images/EventDetailPage2.png)
 
+
+You can click on **JOIN THIS EVENT** button to join the event.  
 You will see that you have joined the event  
 
 ![https://github.com/cs130-w21/7/blob/screenshots/images/EventPage3.png](https://github.com/cs130-w21/7/blob/screenshots/images/EventPage3.png)
 
-3-2 If you select the event from **Your Events**, you will see the detail information of the event and **LEAVE THIS EVENT** button.  
-You can click on **LEAVE THIS EVENT** button to leave the event.  
+3-2 If you select the event from **Your Events**, you will be forwarded to the event details page with **LEAVE THIS EVENT** button.  
 
 ![https://github.com/cs130-w21/7/blob/screenshots/images/EventDetailPage1.png](https://github.com/cs130-w21/7/blob/screenshots/images/EventDetailPage1.png)
 
+You can click on **LEAVE THIS EVENT** button to leave the event.  
 You will see that you have left the event  
 
 ![https://github.com/cs130-w21/7/blob/screenshots/images/EventPage4.png](https://github.com/cs130-w21/7/blob/screenshots/images/EventPage4.png)
