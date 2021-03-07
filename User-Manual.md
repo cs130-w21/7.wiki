@@ -21,7 +21,7 @@ This will lead you to log in page.
 ![https://github.com/cs130-w21/7/blob/master/images/LogInPage1.png](https://github.com/cs130-w21/7/blob/master/images/LogInPage1.png)  
 
 2-1. If you don't have an account, click on **SIGN UP** button  
-This will lead you to sign up page. Fill in the information and click **SIGN UP** button.  
+This will lead you to sign up page. Fill in the information and hit enter or click **SIGN UP** button.  
 
 ![https://github.com/cs130-w21/7/blob/master/images/SignUpPage.png](https://github.com/cs130-w21/7/blob/master/images/SignUpPage.png)  
 
@@ -43,7 +43,7 @@ This will lead you to sign up page. Fill in the information and click **SIGN UP*
 1-2. If you have set your preferences, YummY will recommend restaurants based on your data.
 2. 
 
-### Procedure 4: Create/join events :
+### Procedure 4: Create/Join/Leave events :
 
 1. Click on **Events** tab.  
 In this page, there will be two lists of event cards: one for the events that you are in, and one for all the other events.  
