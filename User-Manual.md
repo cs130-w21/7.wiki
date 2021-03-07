@@ -40,7 +40,7 @@ This will lead you to sign up page. Fill in the information and click **SIGN UP*
 
 1. Click on **Restaurants** tab  
 1-1. If you have skipped **Procedure 2**, you will be recommended based on your current location.  
-1-2. If you have set your preferences, YummY will recommend based on your data.
+1-2. If you have set your preferences, YummY will recommend restaurants based on your data.
 2. 
 
 ### Procedure 4: Create/join events :
