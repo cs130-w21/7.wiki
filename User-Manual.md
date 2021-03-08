@@ -45,7 +45,7 @@ YummY application is up and running : [https://yummy-web.herokuapp.com/](https:/
 
 - If you prefer to trigger the build manually, you can access [Group 7 Travis CI](https://travis-ci.com/github/cs130-w21/7). Then select `Trigger Build`.
 
-![trigger_manual](images/trigger-manual.png)
+![trigger_manual](https://github.com/cs130-w21/7/blob/master/images/trigger-manual.png)
 
 - There will be a pop-up that lets you choose `Branch`, `Commit Message`, and `Custom Config`. Once set, press `Trigger custom build` to start the build.
 
