@@ -82,4 +82,10 @@ You will see that you have left the event
 ![https://github.com/cs130-w21/7/blob/master/images/EventPage4.png](https://github.com/cs130-w21/7/blob/master/images/EventPage4.png)
 
 ### Procedure 5: Setting Page :
-1. Click on the Profile button on the NavBar
+1. Click on the Profile button on the NavBar.
+![https://github.com/cs130-w21/7/blob/master/images/setting_page_profile.PNG](https://github.com/cs130-w21/7/blob/master/images/setting_page_profile.PNG)
+2. Then, you will see your profile's information.
+3. If you need to change your profile's information like your name, your age, or your preferences (cuisines, food type), you just need to update your information in the input fields and click the **update changes** button. You will see the **Successfully updated profile** if your profile is successfully updated.
+4. Moreover, you can change your password, click on the **account security tab**. We only handle the password changes (if you want to update your email or username, you need to contact us).
+5. If you input wrong the current password, it won't allow you to update your password.
+6. If you input the correct password, then the password is updated successfully. 
