@@ -7,7 +7,7 @@
 
 YummY application is up and running : [https://yummy-web.herokuapp.com/](https://yummy-web.herokuapp.com/) 
 
-## Get a Local Copy
+## **Get a Local Copy Guide**
 
 1. Instal latest npm version
   ```sh
@@ -38,6 +38,24 @@ YummY application is up and running : [https://yummy-web.herokuapp.com/](https:/
    npm install                  // Install the React dependencies
    npm start                    // open localhost:3000 browser to deploy the application
    ```
+
+## Deployment Guide
+
+- For compile, test, packaging, we do that automatically every time a Pull Request is created. You can use the command `git push origin <your-branch>` to create a PR to trigger the build automatically.
+
+- If you prefer to trigger the build manually, you can access [Group 7 Travis CI](https://travis-ci.com/github/cs130-w21/7). Then select `Trigger Build`.
+
+![trigger_manual](images/trigger-manual.png)
+
+- There will be a pop-up that lets you choose `Branch`, `Commit Message`, and `Custom Config`. Once set, press `Trigger custom build` to start the build.
+
+![trigger_popup](images/trigger-popup.png)
+
+- If done correctly, the builds will successfully start.
+
+![builds](images/builds-start.png)
+
+- Once the Pull request has passed all the tests and merged to master, the deployment happens automatically.
 
 ## **User Manual**
 
