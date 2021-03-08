@@ -81,4 +81,5 @@ You will see that you have left the event
 
 ![https://github.com/cs130-w21/7/blob/master/images/EventPage4.png](https://github.com/cs130-w21/7/blob/master/images/EventPage4.png)
 
-
+### Procedure 5: Setting Page :
+1. Click on the Profile button on the NavBar
