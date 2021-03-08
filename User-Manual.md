@@ -7,6 +7,38 @@
 
 YummY application is up and running : [https://yummy-web.herokuapp.com/](https://yummy-web.herokuapp.com/) 
 
+## Get a Local Copy
+
+1. Instal latest npm version
+  ```sh
+  npm install npm@latest -g
+  ```
+2. Set up the [Python development environment](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/development_environment). We recommend using a Python virtual environment.
+
+3. Clone the repo
+   ```sh
+   git clone https://github.com/cs130-w21/7.git
+   ```
+4. Go to backend directory and run the server
+    ```sh
+    cd backend
+    virtualenv env                      // create and start a virtual environment
+    . env/bin/activate                  // activate the virtual environment
+    pip3 install -r requirements.txt    // Install the project dependencies
+    pip3 install -r requirements.txt --user // optional: MacOS users
+    python3 manage.py migrate
+    python3 manage.py createsuperuser    // optional: create admin account
+    python3 manage.py makemigrations yummy 
+    python3 manage.py migrate           // run migrate again
+    python3 manage.py runserver         // start the development server on localhost:8000
+    ```
+5. Go to frontend directory, install NPM packages and run the frontend.
+   ```sh
+   cd frontend
+   npm install                  // Install the React dependencies
+   npm start                    // open localhost:3000 browser to deploy the application
+   ```
+
 ## **User Manual**
 
 ### Procedure 1: Create an User Account:
