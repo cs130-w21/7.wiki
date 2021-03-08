@@ -83,9 +83,18 @@ You will see that you have left the event
 
 ### Procedure 5: Setting Page :
 1. Click on the Profile button on the NavBar.
-![https://github.com/cs130-w21/7/blob/master/images/setting_page_profile.PNG](https://github.com/cs130-w21/7/blob/master/images/setting_page_profile.PNG)
+
 2. Then, you will see your profile's information.
+![https://github.com/cs130-w21/7/blob/master/images/setting_page_profile.PNG](https://github.com/cs130-w21/7/blob/master/images/setting_page_profile.PNG)
+
 3. If you need to change your profile's information like your name, your age, or your preferences (cuisines, food type), you just need to update your information in the input fields and click the **update changes** button. You will see the **Successfully updated profile** if your profile is successfully updated.
+![https://github.com/cs130-w21/7/blob/master/images/setting_page_profile1.PNG](https://github.com/cs130-w21/7/blob/master/images/setting_page_profile1.PNG)
+
 4. Moreover, you can change your password, click on the **account security tab**. We only handle the password changes (if you want to update your email or username, you need to contact us).
+![https://github.com/cs130-w21/7/blob/master/images/setting_page_accountsecurity.PNG](https://github.com/cs130-w21/7/blob/master/images/setting_page_accountsecurity.PNG)
+
 5. If you input wrong the current password, it won't allow you to update your password.
+![https://github.com/cs130-w21/7/blob/master/images/setting_page_accountsecurity1.PNG](https://github.com/cs130-w21/7/blob/master/images/setting_page_accountsecurity1.PNG)
+
 6. If you input the correct password, then the password is updated successfully. 
+![https://github.com/cs130-w21/7/blob/master/images/setting_page_accountsecurity2.PNG](https://github.com/cs130-w21/7/blob/master/images/setting_page_accountsecurity2.PNG)
