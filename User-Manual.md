@@ -88,13 +88,29 @@ This will lead you to sign up page. Fill in the information and hit enter or cli
 
 ### Procedure 2: Create your personal habits and preferences:
 1. Click on **Profile** tab
+You will be able to update profile details and create preferences and eating habits.  
+
+![https://github.com/cs130-w21/7/blob/master/images/ProfilePage1.png](https://github.com/cs130-w21/7/blob/master/images/ProfilePage1.png)
+
+![https://github.com/cs130-w21/7/blob/master/images/ProfilePage2.png](https://github.com/cs130-w21/7/blob/master/images/ProfilePage2.png)
+
+There is also an **Account Security** button where you can reset your password.  
+
+![https://github.com/cs130-w21/7/blob/master/images/ProfilePage3.png](https://github.com/cs130-w21/7/blob/master/images/ProfilePage3.png)
 
 ### Procedure 3: Find out what YummY recommends based on your habits and preferences :
 
 1. Click on **Restaurants** tab  
-1-1. If you have skipped **Procedure 2**, you will be recommended based on your current location.  
+1-1. If you have skipped **Procedure 2**, you won't be able to get recommendations.  
+
+![https://github.com/cs130-w21/7/blob/master/images/Restaurants1.png](https://github.com/cs130-w21/7/blob/master/images/Restaurants1.png)
+
 1-2. If you have set your preferences, YummY will recommend restaurants based on your data.
-2. 
+
+![https://github.com/cs130-w21/7/blob/master/images/Restaurants2.png](https://github.com/cs130-w21/7/blob/master/images/Restaurants2.png)
+
+2. If you click on any of recommended restaurants, you will be forward to **Create Event Page** with restaurant information.  
+Detail explanation on events will be in **Procedure 4** below.
 
 ### Procedure 4: Create/Join/Leave events :
 
