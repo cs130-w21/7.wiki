@@ -2,7 +2,8 @@
 
 1. For Demonstration purpose, please create one user account at YummY.
 2. User validating token is only good for 2 hours, so you will be logged out after the token expires.
-3. Currently, updating the user profile API does not work. In order to test **recommendation(Restaurants Tab)** make sure to login using the pre-registered account given below :  
+3. Currently, updating the user profile API does not work.  
+In order to test **recommendation(Restaurants Tab)** make sure to login using the pre-registered account given below :  
 **Email** : leroy1@gmail.com  
 **Password** : thanh1
 
