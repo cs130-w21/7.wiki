@@ -2,6 +2,9 @@
 
 1. For Demonstration purpose, please create one user account at YummY.
 2. User validating token is only good for 2 hours, so you will be logged out after the token expires.
+3. Currently, updating the user profile API does not work. In order to test **recommendation(Restaurants Tab)** make sure to login using the pre-registered account given below :  
+**Email** : leroy1@gmail.com  
+**Password** : thanh1
 
 ## **Deployed website**
 
@@ -105,7 +108,10 @@ There is also an **Account Security** button where you can reset your password.
 
 ![https://github.com/cs130-w21/7/blob/master/images/Restaurants1.png](https://github.com/cs130-w21/7/blob/master/images/Restaurants1.png)
 
-1-2. If you have set your preferences, YummY will recommend restaurants based on your data.
+1-2. If you have set your preferences, YummY will recommend restaurants based on your data.  
+Make sure to login using the pre-registered account given below :  
+**Email** : leroy1@gmail.com  
+**Password** : thanh1  
 
 ![https://github.com/cs130-w21/7/blob/master/images/Restaurants2.png](https://github.com/cs130-w21/7/blob/master/images/Restaurants2.png)
 
