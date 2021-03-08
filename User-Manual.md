@@ -49,13 +49,16 @@ YummY application is up and running : [https://yummy-web.herokuapp.com/](https:/
 
 - There will be a pop-up that lets you choose `Branch`, `Commit Message`, and `Custom Config`. Once set, press `Trigger custom build` to start the build.
 
-![trigger_popup](images/trigger-popup.png)
+![trigger_popup](https://github.com/cs130-w21/7/blob/master/images/trigger-manual.png)
 
 - If done correctly, the builds will successfully start.
 
-![builds](images/builds-start.png)
+![builds](https://github.com/cs130-w21/7/blob/master/images/builds-start.png)
 
 - Once the Pull request has passed all the tests and merged to master, the deployment happens automatically.
+
+![deployment](https://github.com/cs130-w21/7/blob/master/images/deployment.PNG)
+
 
 ## **User Manual**
 
